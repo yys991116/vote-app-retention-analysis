@@ -8,7 +8,7 @@
 | 형태 | 데이터 분석 부트캠프 DA 16기 6팀 (6명) 최종 프로젝트 → 이후 보고서 개인 고도화 |
 | 역할 | **팀장** — 분석 방향 설정과 업무 분배(총괄), 최종 보고서 작성, 보고서 개인 고도화 |
 | 사용 기술 | Python(pandas, numpy, scipy), SQL(BigQuery), 부트스트랩·층별 표준화·Holm 보정, GitHub Actions, GitHub Pages, Gemini API, Figma |
-| 산출물 | [최종 보고서](docs/report.pdf) · 팀 대시보드(팀원 구현, 7장 참고) · [PING 개선안 프로토타입](https://claude.ai/artifact/2mCpFYKGqxHZQJtrwCemWk) |
+| 산출물 | [최종 보고서](docs/report.pdf) · [분석 노트북](notebooks/analysis.ipynb) · 팀 대시보드(팀원 구현, 7장 참고) · [PING 개선안 프로토타입](https://claude.ai/artifact/2mCpFYKGqxHZQJtrwCemWk) |
 
 ---
 
@@ -138,6 +138,6 @@ PM 팀장이 A/B 테스트 전후로 "방문이 완료로, 완료가 재방문�
 ├── docs/
 │   └── report.pdf             # 최종 보고서 (고도화·포트폴리오 수정본)
 ├── notebooks/
-│   └── analysis.ipynb         # 분석 코드 (출력 정리본) <!-- 업로드 예정 -->
+│   └── analysis.ipynb         # 전체 분석 코드 (Colab, 출력 포함 · 원본 데이터 미포함)
 └── images/                    # 대시보드 화면 캡처
 ```
