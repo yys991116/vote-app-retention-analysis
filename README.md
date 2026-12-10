@@ -84,7 +84,19 @@
 
 ## 7. 대시보드 & 자동화 파이프라인
 
-> 대시보드는 팀원 계정에 배포되어 있어 공개 링크는 생략했습니다. 화면 캡처는 `images/`에 추가 예정입니다.
+> 대시보드는 팀원 계정에 배포되어 있어 공개 링크는 생략하고 화면 캡처로 대신합니다.
+
+![핵심 지표와 AI 요약](images/dashboard_1_kpi_ai_summary.png)
+
+<details>
+<summary>대시보드 전체 화면 보기 (참여 · 반복 · 규모 · 가드레일)</summary>
+
+![참여: 방문이 투표로 이어지는가](images/dashboard_2_engagement.png)
+![반복: 완료하면 다시 오는가](images/dashboard_3_repeat.png)
+![규모: 얼마나 오는가](images/dashboard_4_scale.png)
+![가드레일: 참여가 늘어도 사용자 경험은 괜찮은가](images/dashboard_5_guardrail.png)
+
+</details>
 
 PM 팀장이 A/B 테스트 전후로 "방문이 완료로, 완료가 재방문으로 이어지는가"를 볼 수 있도록 설계했습니다.
 
@@ -127,5 +139,5 @@ PM 팀장이 A/B 테스트 전후로 "방문이 완료로, 완료가 재방문�
 │   └── report.pdf             # 최종 보고서 (고도화·포트폴리오 수정본)
 ├── notebooks/
 │   └── analysis.ipynb         # 분석 코드 (출력 정리본) <!-- 업로드 예정 -->
-└── images/                    # 핵심 그래프
+└── images/                    # 대시보드 화면 캡처
 ```
